@@ -1,5 +1,7 @@
 # photo-dump-generator
 
+
+**Status: v1 shipped.** CLI + word-card generator, 13 tests passing. Next: run on real photo batches and tune scoring weights from picks/rejects.
 Drop in a batch of photos. Get back the best 5–6, ordered for an
 Instagram carousel — with the score and reason for every pick.
 
